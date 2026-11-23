@@ -19,7 +19,7 @@
             "open_issues": 6,
             "owner": "alexfru",
             "repo": "SmallerC",
-            "stars": 1582,
+            "stars": 1583,
             "topics": [
               "c",
               "c-compiler",
@@ -51,7 +51,7 @@
             "open_issues": 281,
             "owner": "open-watcom",
             "repo": "open-watcom-v2",
-            "stars": 1300,
+            "stars": 1302,
             "topics": []
           },
           "first_seen": "2026-08-28T15:45:15.613Z"
@@ -203,7 +203,7 @@
                 "open_issues": 3,
                 "owner": "microsoft",
                 "repo": "MS-DOS",
-                "stars": 32252,
+                "stars": 32251,
                 "topics": [
                   "ms-dos"
                 ]
@@ -233,7 +233,7 @@
                 "open_issues": 402,
                 "owner": "liballeg",
                 "repo": "allegro5",
-                "stars": 2136,
+                "stars": 2137,
                 "topics": [
                   "android",
                   "audio",
@@ -333,11 +333,11 @@
                     "id": 47593546,
                     "language": "C",
                     "license": null,
-                    "last_commit": "2026-11-22T02:37:18Z",
-                    "open_issues": 154,
+                    "last_commit": "2026-11-22T19:37:17Z",
+                    "open_issues": 149,
                     "owner": "NetHack",
                     "repo": "NetHack",
-                    "stars": 3997,
+                    "stars": 3999,
                     "topics": [
                       "c",
                       "game",
@@ -615,7 +615,7 @@
                     "open_issues": 15,
                     "owner": "id-Software",
                     "repo": "DOOM",
-                    "stars": 19935,
+                    "stars": 19945,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T15:45:15.613Z"
@@ -678,7 +678,7 @@
                     "open_issues": 5,
                     "owner": "keendreams",
                     "repo": "keen",
-                    "stars": 1975,
+                    "stars": 1976,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T15:45:15.613Z"
@@ -885,7 +885,7 @@
                 "open_issues": 107,
                 "owner": "crazii",
                 "repo": "SBEMU",
-                "stars": 798,
+                "stars": 800,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:45:15.613Z"
@@ -925,7 +925,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-22T12:06:26.032Z",
+    "last_updated": "2026-11-23T13:47:50.750Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of references for development of DOS applications.",
@@ -937,7 +937,7 @@
       "open_issues": 1,
       "owner": "balintkissdev",
       "repo": "awesome-dos",
-      "stars": 648,
+      "stars": 649,
       "topics": [
         "awesome",
         "awesome-list",
