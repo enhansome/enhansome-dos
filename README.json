@@ -47,7 +47,7 @@
             "id": 5390641,
             "language": "C",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-26T13:07:59Z",
+            "last_commit": "2026-11-27T10:28:19Z",
             "open_issues": 283,
             "owner": "open-watcom",
             "repo": "open-watcom-v2",
@@ -233,7 +233,7 @@
                 "open_issues": 402,
                 "owner": "liballeg",
                 "repo": "allegro5",
-                "stars": 2137,
+                "stars": 2138,
                 "topics": [
                   "android",
                   "audio",
@@ -337,7 +337,7 @@
                     "open_issues": 148,
                     "owner": "NetHack",
                     "repo": "NetHack",
-                    "stars": 4006,
+                    "stars": 4005,
                     "topics": [
                       "c",
                       "game",
@@ -615,7 +615,7 @@
                     "open_issues": 15,
                     "owner": "id-Software",
                     "repo": "DOOM",
-                    "stars": 19961,
+                    "stars": 19965,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T15:45:15.613Z"
@@ -636,7 +636,7 @@
                     "open_issues": 5,
                     "owner": "id-Software",
                     "repo": "Quake",
-                    "stars": 6147,
+                    "stars": 6149,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T15:45:15.613Z"
@@ -885,7 +885,7 @@
                 "open_issues": 107,
                 "owner": "crazii",
                 "repo": "SBEMU",
-                "stars": 802,
+                "stars": 803,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:45:15.613Z"
@@ -925,7 +925,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-26T13:19:34.141Z",
+    "last_updated": "2026-11-27T13:16:50.896Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of references for development of DOS applications.",
