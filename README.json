@@ -51,7 +51,7 @@
             "open_issues": 283,
             "owner": "open-watcom",
             "repo": "open-watcom-v2",
-            "stars": 1303,
+            "stars": 1305,
             "topics": []
           },
           "first_seen": "2026-08-28T15:45:15.613Z"
@@ -203,7 +203,7 @@
                 "open_issues": 3,
                 "owner": "microsoft",
                 "repo": "MS-DOS",
-                "stars": 32251,
+                "stars": 32255,
                 "topics": [
                   "ms-dos"
                 ]
@@ -333,11 +333,11 @@
                     "id": 47593546,
                     "language": "C",
                     "license": null,
-                    "last_commit": "2026-11-26T11:45:04Z",
-                    "open_issues": 148,
+                    "last_commit": "2026-11-28T02:37:17Z",
+                    "open_issues": 147,
                     "owner": "NetHack",
                     "repo": "NetHack",
-                    "stars": 4005,
+                    "stars": 4009,
                     "topics": [
                       "c",
                       "game",
@@ -615,7 +615,7 @@
                     "open_issues": 15,
                     "owner": "id-Software",
                     "repo": "DOOM",
-                    "stars": 19965,
+                    "stars": 19971,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T15:45:15.613Z"
@@ -636,7 +636,7 @@
                     "open_issues": 5,
                     "owner": "id-Software",
                     "repo": "Quake",
-                    "stars": 6149,
+                    "stars": 6147,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T15:45:15.613Z"
@@ -825,7 +825,7 @@
                     "open_issues": 0,
                     "owner": "OpenSourcedGames",
                     "repo": "Heretic",
-                    "stars": 56,
+                    "stars": 57,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T15:45:15.613Z"
@@ -846,7 +846,7 @@
                     "open_issues": 0,
                     "owner": "OpenSourcedGames",
                     "repo": "Hexen",
-                    "stars": 49,
+                    "stars": 50,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T15:45:15.613Z"
@@ -925,7 +925,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T13:16:50.896Z",
+    "last_updated": "2026-11-28T12:31:53.297Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of references for development of DOS applications.",
