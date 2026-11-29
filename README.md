@@ -52,7 +52,7 @@ platform.
 ### Scripting languages and interpreters for DOS
 
 * [DOjS](https://github.com/SuperIlu/DOjS) ⭐ 965 | 🐛 16 | 🌐 C | 📅 2025-11-22 - JavaScript programming environment for MS-DOS, FreeDOS or any DOS-based Windows (like 95, 98, ME).
-* [Micropython for FreeDOS](https://github.com/pohmelie/micropython-freedos) ⭐ 28 | 🐛 1 | 🌐 C | 📅 2016-10-26 - FreeDOS ad-hoc module for [micropython](https://github.com/micropython/micropython) ⭐ 22,242 | 🐛 1,600 | 🌐 C | 📅 2026-11-27.
+* [Micropython for FreeDOS](https://github.com/pohmelie/micropython-freedos) ⭐ 28 | 🐛 1 | 🌐 C | 📅 2016-10-26 - FreeDOS ad-hoc module for [micropython](https://github.com/micropython/micropython) ⭐ 22,246 | 🐛 1,599 | 🌐 C | 📅 2026-11-27.
 * [Lua for DOS](https://archive.org/details/lua5.3.5) - Online demo of Lua 5.3.5, compiled for MS-DOS on the Intel 80486 processor.
 * [perldos](https://perldoc.perl.org/perldos) - Perl for DOS.
 * [PythonD](http://www.caddit.net/pythond/) - Python for DOS, including multi-threading, networking and OpenGL.
@@ -200,7 +200,7 @@ platform.
 
 List of all homebrew DOS games: <http://www.doshaven.eu>
 
-* [NetHack](https://github.com/NetHack/NetHack) ⭐ 4,009 | 🐛 147 | 🌐 C | 📅 2026-11-28 - Descendant of the original [NetHack](https://en.wikipedia.org/wiki/NetHack) roguelike game first released in 1987 available on multiple platforms.
+* [NetHack](https://github.com/NetHack/NetHack) ⭐ 4,009 | 🐛 149 | 🌐 C | 📅 2026-11-28 - Descendant of the original [NetHack](https://en.wikipedia.org/wiki/NetHack) roguelike game first released in 1987 available on multiple platforms.
 * [Floppy Bird](https://github.com/icebreaker/floppybird) ⭐ 935 | 🐛 3 | 🌐 Assembly | 📅 2020-04-01 - Flappy Bird clone written in 16 bit assembly. Not a DOS program, but a PC-Booter application instead (although it's also possible to build a COM executable for DOS).
 * [DOS Defender](https://github.com/skeeto/dosdefender-ld31) ⭐ 138 | 🐛 2 | 🌐 C | 📅 2023-09-11 - Christopher Wellons's x86 real mode DOS Asteroids clone created as an entry for Ludum Dare #31.
 * [Dungeons of Noudar](https://github.com/TheFakeMontyOnTheRun/dungeons-of-noudar) ⭐ 64 | 🐛 4 | 🌐 C++ | 📅 2026-08-25 - First-person 2.5D dungeon-crawler on protected mode. Written in C++, includes software rendering, fixed point math, test coverage and sound (PC speaker, Adlib, OPL2LPT).
@@ -231,7 +231,7 @@ List of all homebrew DOS games: <http://www.doshaven.eu>
 
 #### Commercial games with published source code
 
-* [Doom](https://github.com/id-Software/DOOM) ⭐ 19,971 | 🐛 15 | 🌐 C++ | 📅 2024-05-24 - Sci-fi FPS developed by id Software where you fight demons from hell on Mars. The DOS-specific code for Doom could not be published because of a dependency to the licensed DMX sound library, hence why it's cleaned up and only the Linux source is there. However, the Heretic and Hexen projects contain the original DOS code in a way where DMX-related code is removed.
+* [Doom](https://github.com/id-Software/DOOM) ⭐ 19,974 | 🐛 15 | 🌐 C++ | 📅 2024-05-24 - Sci-fi FPS developed by id Software where you fight demons from hell on Mars. The DOS-specific code for Doom could not be published because of a dependency to the licensed DMX sound library, hence why it's cleaned up and only the Linux source is there. However, the Heretic and Hexen projects contain the original DOS code in a way where DMX-related code is removed.
 * [Quake](https://github.com/id-Software/Quake) ⭐ 6,147 | 🐛 5 | 🌐 C | 📅 2024-06-15 - FPS developed by id Software set in a fully 3D world. Written in C. Compiled with DJGPP for DOS.
   * [Quake Engine Code Review series](https://fabiensanglard.net/quakeSource/index.php) - Code analysis by Fabien Sanglard.
 * [Wolfenstein 3D](https://github.com/id-Software/wolf3d) ⭐ 2,577 | 🐛 1 | 📅 2012-02-06 - FPS developed by id Software set in the Nazi German prison Castle Wolfenstein. Features pseudo-3D graphics with raycasting technique. Written in C and assembly.
@@ -242,7 +242,7 @@ List of all homebrew DOS games: <http://www.doshaven.eu>
 * [Catacomb](https://github.com/CatacombGames/Catacomb) ⭐ 146 | 🐛 0 | 📅 2014-06-05 - 2D top-down shooter developed by Softdisk (later becoming id Software). Supports EGA and CGA graphics. Written in Turbo Pascal and assembly.
 * [Rise of the Triad: Dark War](https://github.com/videogamepreservation/rott) ⚠️ Archived - FPS developed by Apogee. It was developed as a follow-up to Wolfenstein 3D, but was altered and became a standalone game instead. Uses a heavily modified Wolfenstein 3D engine. Written in C.
 * [Descent II](https://github.com/videogamepreservation/descent2) ⚠️ Archived - Sequel to Descent. Written in C and assembly.
-* [Heretic](https://github.com/OpenSourcedGames/Heretic) ⭐ 57 | 🐛 0 | 🌐 C++ | 📅 2013-05-08 - Dark fantasy FPS running on id Software's Doom engine.
+* [Heretic](https://github.com/OpenSourcedGames/Heretic) ⭐ 56 | 🐛 0 | 🌐 C++ | 📅 2013-05-08 - Dark fantasy FPS running on id Software's Doom engine.
 * [Hexen: Beyond Heretic](https://github.com/OpenSourcedGames/Hexen) ⭐ 50 | 🐛 0 | 🌐 C++ | 📅 2013-05-08 - Indirect sequel to Heretic.
   * Original [SourceForge link](https://sourceforge.net/projects/heretic/files/) for Heretic/Hexen.
 * [Abuse](https://web.archive.org/web/20190801083909/https://www.classicdosgames.com/game/Abuse.html) - Sci-fi side-scrolling platform game. Regarded as an innovative cult classic by most people. Supports SVGA mode up to 1280x1024 resolution. Written in C, the architecture includes a Lisp-scripting engine.
@@ -258,9 +258,9 @@ List of all homebrew DOS games: <http://www.doshaven.eu>
 
 ### Sound card emulators
 
-* [SBEMU](https://github.com/crazii/SBEMU) ⭐ 803 | 🐛 107 | 🌐 C | 📅 2026-11-25 - A TSR that emulates Sound Blaster and OPL3 in pure DOS using modern PCI-based (onboard and add-in card) sound cards. Supports both real mode and protected mode games!
+* [SBEMU](https://github.com/crazii/SBEMU) ⭐ 805 | 🐛 107 | 🌐 C | 📅 2026-11-25 - A TSR that emulates Sound Blaster and OPL3 in pure DOS using modern PCI-based (onboard and add-in card) sound cards. Supports both real mode and protected mode games!
 * [VSB](https://github.com/Baron-von-Riedesel/VSBHDA) ⭐ 175 | 🐛 46 | 🌐 C | 📅 2026-11-02 - A fork of SBEMU (see above), which also aims to offer Sound Blaster emulation for modern PC hardware, in both real mode and protected mode games.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
