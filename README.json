@@ -51,7 +51,7 @@
             "open_issues": 283,
             "owner": "open-watcom",
             "repo": "open-watcom-v2",
-            "stars": 1305,
+            "stars": 1306,
             "topics": []
           },
           "first_seen": "2026-08-28T15:45:15.613Z"
@@ -203,7 +203,7 @@
                 "open_issues": 3,
                 "owner": "microsoft",
                 "repo": "MS-DOS",
-                "stars": 32256,
+                "stars": 32257,
                 "topics": [
                   "ms-dos"
                 ]
@@ -333,11 +333,11 @@
                     "id": 47593546,
                     "language": "C",
                     "license": null,
-                    "last_commit": "2026-11-28T21:37:16Z",
+                    "last_commit": "2026-11-30T03:20:04Z",
                     "open_issues": 149,
                     "owner": "NetHack",
                     "repo": "NetHack",
-                    "stars": 4009,
+                    "stars": 4010,
                     "topics": [
                       "c",
                       "game",
@@ -615,7 +615,7 @@
                     "open_issues": 15,
                     "owner": "id-Software",
                     "repo": "DOOM",
-                    "stars": 19974,
+                    "stars": 19978,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T15:45:15.613Z"
@@ -633,7 +633,7 @@
                     "language": "C",
                     "license": null,
                     "last_commit": "2024-06-15T17:16:08Z",
-                    "open_issues": 5,
+                    "open_issues": 4,
                     "owner": "id-Software",
                     "repo": "Quake",
                     "stars": 6147,
@@ -741,7 +741,7 @@
                     "open_issues": 0,
                     "owner": "CatacombGames",
                     "repo": "Catacomb3D",
-                    "stars": 209,
+                    "stars": 210,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T15:45:15.613Z"
@@ -885,7 +885,7 @@
                 "open_issues": 107,
                 "owner": "crazii",
                 "repo": "SBEMU",
-                "stars": 805,
+                "stars": 806,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:45:15.613Z"
@@ -925,7 +925,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T12:45:07.924Z",
+    "last_updated": "2026-11-30T14:41:13.567Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of references for development of DOS applications.",
